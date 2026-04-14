@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flight Booking</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+            background: url("https://thumbs.dreamstime.com/b/take-off-aeroplane-business-over-cityscape-beautiful-sunset-background-65831317.jpg?w=992") no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .box {
+            width: 450px;
+            margin: 80px auto;
+            padding: 20px;
+            background: rgba(92, 87, 87, 0.019);
+            border-radius: 10px;
+            box-shadow: 0 0 15px black;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: darkgreen;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Book Your Flight</h2>
+    <form>
+        <input type="text" placeholder="From" required>
+        <input type="text" placeholder="To" required>
+        <input type="date" required>
+        <input type="date">
+        <select>
+            <option>Economy</option>
+            <option>Business</option>
+            <option>First Class</option>
+        </select>
+        <button type="submit">Search Flights</button>
+    </form>
+</div>
+
+</body>
+</html>
